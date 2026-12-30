@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     statusBarStyle: "black-translucent",
     title: "ThinkCab",
   },
-  icons: {
+  icons: { 
     apple: "/icon-192.png",
   },
 };
